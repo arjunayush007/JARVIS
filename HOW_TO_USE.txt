@@ -1,0 +1,54 @@
+=======================================================
+               J.A.R.V.I.S. Version 2.0
+=======================================================
+
+Welcome to your upgraded Jarvis AI Assistant!
+
+WHAT'S NEW IN VERSION 2.0:
+--------------------------
+1. ULTRA-REALISTIC NEURAL VOICE (Edge-TTS)
+   - Replaced robotic Windows SAPI with a smooth, natural British JARVIS voice ("en-GB-RyanNeural").
+   - If offline or disconnected, it automatically and seamlessly falls back to Windows voices without crashing.
+   - Configurable in config.json ("tts_engine": "edge-tts", "edge_voice": "en-GB-RyanNeural").
+
+2. SCREEN VISION & MULTIMODAL AWARENESS
+   - You can now ask Jarvis what is on your screen!
+   - Try saying:
+     * "What's on my screen?"
+     * "Look at my screen"
+     * "Check my screen"
+     * "Read this error on my screen"
+   - Jarvis takes a screen capture and uses Gemini Vision to describe or explain what you are looking at in 1-2 spoken sentences.
+
+3. YOUTUBE & MEDIA CONTROLS
+   - Direct voice commands for music and media:
+     * "Play Bohemian Rhapsody on YouTube"
+     * "Play lofi beats on YouTube"
+     * "Pause music" / "Play music" / "Resume music"
+     * "Next song" / "Previous song" / "Skip track"
+
+4. REAL-TIME DATE & TIME CONTEXT
+   - Fixed the hallucination where Gemini was unaware of the current year (2026).
+   - Jarvis now has accurate, live real-world date and time injected directly into its brain.
+
+5. FIXED SEARCH PARSING
+   - Conversational search commands like "just search it online" or "search for X online" now correctly search the actual topic instead of literal phrases.
+
+-------------------------------------------------------
+HOW TO RUN:
+-------------------------------------------------------
+Method A (Direct Executable):
+  1. Open the "dist\JARVIS" folder.
+  2. Double-click "JARVIS.exe" (or run "Start JARVIS.bat").
+  3. That's it! No Python, terminals, or VS Code required.
+
+Method B (Portable ZIP):
+  - You also have "JARVIS_v2_Portable.zip" in this directory.
+  - You can copy this ZIP anywhere (Desktop, USB drive, another laptop) and extract it to run standalone.
+
+-------------------------------------------------------
+ORIGINAL FILES:
+-------------------------------------------------------
+Your original folder ("C:\Users\arjun\OneDrive\Documents\voice control")
+was kept 100% untouched. All new improvements live in this separate JARVIS_v2 folder.
+=======================================================

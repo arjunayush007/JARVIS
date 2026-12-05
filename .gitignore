@@ -1,0 +1,8 @@
+/build/
+/dist/
+/JARVIS_v2_Portable.zip
+/config.json
+__pycache__/
+/_tts_cache/
+*.py[cod]
+*.log
